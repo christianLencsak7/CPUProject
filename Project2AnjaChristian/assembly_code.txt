@@ -1,0 +1,15 @@
+.text
+LDR X1, X0, 0   // pull 0 + 0 (imm)from the memory to X1, so X1 equals 1
+LDR X2, X1, 1   // pull memory location 1 + 1(imm) to X2, so X2 equals 2 
+ADD X3, X1, X2  // ADD 1 and 2 which is X3 = 3
+ADD X0, X3, X3  // ADD 3 + 3 = 6  
+STR X2, X0, 1   // Store  to the memory at location 5 + 1 so now it stores 7 instead of 2
+SUB X0, X0, X2  // X0 = 6 - 2 = 4
+
+.data
+.int 1 
+.int 2 
+.int 2 
+
+
+
